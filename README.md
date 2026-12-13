@@ -1,5 +1,8 @@
 # Fakeplayer Chunkloader
 
+[![Modrinth Downloads](https://img.shields.io/modrinth/dt/fakeplayerchunkloader?style=for-the-badge&logo=modrinth&label=Modrinth&color=00AF5C)](https://modrinth.com/mod/fakeplayerchunkloader)
+[![CurseForge Downloads](https://img.shields.io/curseforge/dt/1386365?style=for-the-badge&logo=curseforge&label=CurseForge&color=F16436)](https://www.curseforge.com/minecraft/mc-mods/fakeplayer-chunkloader)
+
 A Minecraft mod that keeps chunks loaded with fake players while providing live HUDs and map controls for monitoring without relying on real players.
 
 ## Supported versions
